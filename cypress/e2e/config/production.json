@@ -1,0 +1,12 @@
+{
+  "api": {
+    "url": {
+      "host": "mortgagebrokertools.co.uk"
+    }
+  },
+  "www": {
+    "url": {
+      "host": "open.mortgagebrokertools.co.uk"
+    }
+  }
+}

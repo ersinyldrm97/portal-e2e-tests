@@ -1,0 +1,17 @@
+{
+  "api": {
+    "url": {
+      "protocol": "https",
+      "port": 443
+    }
+  },
+  "www": {
+    "url": {
+      "protocol": "https",
+      "port": 443
+    }
+  },
+  "sandbox": {
+    "lenderName": "Nationwide"
+  }
+}

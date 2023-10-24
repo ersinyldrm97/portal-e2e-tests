@@ -1,0 +1,12 @@
+{
+  "api": {
+    "url": {
+      "host": "mortgagehealth.co.uk"
+    }
+  },
+  "www": {
+    "url": {
+      "host": "open.mortgagehealth.co.uk"
+    }
+  }
+}
